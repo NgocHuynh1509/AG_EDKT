@@ -1,0 +1,164 @@
+{
+  "dataset": "assist09",
+  "scenario": "step_trap",
+  "rho": 0.8,
+  "seeds": [
+    42
+  ],
+  "folds": 1,
+  "epochs": 6,
+  "summary": {
+    "edkt": {
+      "n_runs": 1,
+      "test_auc_mean": 67.61667857946088,
+      "test_auc_std": 0.0,
+      "bshap_trap_mean": 0.5334839692427131,
+      "bshap_trap_std": 0.0,
+      "mono_viol_mean": 31.425611808882557,
+      "mono_viol_std": 0.0,
+      "elapsed_sec_mean": 8.695708899991587
+    },
+    "dkt_plus": {
+      "n_runs": 1,
+      "test_auc_mean": 70.75783984080148,
+      "test_auc_std": 0.0,
+      "bshap_trap_mean": 0.4326794994386391,
+      "bshap_trap_std": 0.0,
+      "mono_viol_mean": 31.345763736026587,
+      "mono_viol_std": 0.0,
+      "elapsed_sec_mean": 10.009669799997937
+    },
+    "m7": {
+      "n_runs": 1,
+      "test_auc_mean": 71.1580869515194,
+      "test_auc_std": 0.0,
+      "bshap_trap_mean": 0.38365746273968065,
+      "bshap_trap_std": 0.0,
+      "mono_viol_mean": 30.549441063490008,
+      "mono_viol_std": 0.0,
+      "elapsed_sec_mean": 12.235076900047716
+    },
+    "m7_random_dktp": {
+      "n_runs": 1,
+      "test_auc_mean": 71.2544725007846,
+      "test_auc_std": 0.0,
+      "bshap_trap_mean": 0.41397955435226835,
+      "bshap_trap_std": 0.0,
+      "mono_viol_mean": 31.18822564633778,
+      "mono_viol_std": 0.0,
+      "elapsed_sec_mean": 11.012449400033802
+    },
+    "ag_edkt_plus": {
+      "n_runs": 1,
+      "test_auc_mean": 72.3284602298703,
+      "test_auc_std": 0.0,
+      "bshap_trap_mean": 0.32924126921874963,
+      "bshap_trap_std": 0.0,
+      "mono_viol_mean": 26.539772972506366,
+      "mono_viol_std": 0.0,
+      "elapsed_sec_mean": 14.10655579995364
+    },
+    "oracle_m3": {
+      "n_runs": 1,
+      "test_auc_mean": 74.16444770626927,
+      "test_auc_std": 0.0,
+      "bshap_trap_mean": 0.03969598721179677,
+      "bshap_trap_std": 0.0,
+      "mono_viol_mean": 11.07082739867927,
+      "mono_viol_std": 0.0,
+      "elapsed_sec_mean": 14.739780200005043
+    }
+  },
+  "runs": {
+    "edkt": [
+      {
+        "seed": 42,
+        "fold": "fold0",
+        "best_epoch": 6,
+        "test_auc": 0.6761667857946089,
+        "test_rmse": 0.46179207285780255,
+        "test_r2": 0.07096761465072632,
+        "bshap_trap": 0.5334839692427131,
+        "mono_viol": 0.3142561180888256,
+        "waviness_l1": 0.13055082836093948,
+        "last_det_p": null,
+        "elapsed_sec": 8.695708899991587
+      }
+    ],
+    "dkt_plus": [
+      {
+        "seed": 42,
+        "fold": "fold0",
+        "best_epoch": 5,
+        "test_auc": 0.7075783984080148,
+        "test_rmse": 0.44569574562269293,
+        "test_r2": 0.13460403680801392,
+        "bshap_trap": 0.4326794994386391,
+        "mono_viol": 0.3134576373602659,
+        "waviness_l1": 0.03596273649461497,
+        "last_det_p": null,
+        "elapsed_sec": 10.009669799997937
+      }
+    ],
+    "m7": [
+      {
+        "seed": 42,
+        "fold": "fold0",
+        "best_epoch": 6,
+        "test_auc": 0.711580869515194,
+        "test_rmse": 0.4432159393464571,
+        "test_r2": 0.1442071795463562,
+        "bshap_trap": 0.38365746273968065,
+        "mono_viol": 0.30549441063490007,
+        "waviness_l1": 0.07532309628349686,
+        "last_det_p": 0.7799079754601227,
+        "elapsed_sec": 12.235076900047716
+      }
+    ],
+    "m7_random_dktp": [
+      {
+        "seed": 42,
+        "fold": "fold0",
+        "best_epoch": 6,
+        "test_auc": 0.712544725007846,
+        "test_rmse": 0.4452821486988271,
+        "test_r2": 0.1362094283103943,
+        "bshap_trap": 0.41397955435226835,
+        "mono_viol": 0.3118822564633778,
+        "waviness_l1": 0.03181833422343542,
+        "last_det_p": 0.12346625766871165,
+        "elapsed_sec": 11.012449400033802
+      }
+    ],
+    "ag_edkt_plus": [
+      {
+        "seed": 42,
+        "fold": "fold0",
+        "best_epoch": 6,
+        "test_auc": 0.723284602298703,
+        "test_rmse": 0.43976805528547624,
+        "test_r2": 0.1574702262878418,
+        "bshap_trap": 0.32924126921874963,
+        "mono_viol": 0.26539772972506365,
+        "waviness_l1": 0.026975522109682338,
+        "last_det_p": 0.5483128834355828,
+        "elapsed_sec": 14.10655579995364
+      }
+    ],
+    "oracle_m3": [
+      {
+        "seed": 42,
+        "fold": "fold0",
+        "best_epoch": 6,
+        "test_auc": 0.7416444770626928,
+        "test_rmse": 0.43370283318360076,
+        "test_r2": 0.18055003881454468,
+        "bshap_trap": 0.03969598721179677,
+        "mono_viol": 0.1107082739867927,
+        "waviness_l1": 0.027207255460227432,
+        "last_det_p": null,
+        "elapsed_sec": 14.739780200005043
+      }
+    ]
+  }
+}
